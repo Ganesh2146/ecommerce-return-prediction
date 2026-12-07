@@ -4,7 +4,7 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
-app = FastAPI(title="E-Commerce Return Prediction API", version="1.0.0")
+app = FastAPI(title="E-Commerce Return Prediction API", version="1.1.0")
 
 MODEL_PATH = os.getenv("MODEL_PATH", "model.joblib")
 _model = None
